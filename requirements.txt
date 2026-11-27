@@ -1,0 +1,21 @@
+# CPU-only PyTorch — install FIRST (Coqui-compatible, no torchcodec/CUDA):
+#   pip install torch==2.6.0+cpu torchaudio==2.6.0+cpu --index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0
+torchaudio==2.6.0
+youtube-transcript-api>=1.0.0
+yt-dlp>=2024.8.0
+transformers==4.57.1
+huggingface-hub<1.0
+sentencepiece>=0.2.0
+coqui-tts>=0.24.0
+soundfile>=0.12.1
+numpy>=1.24.0,<2.0.0
+rich>=13.7.0
+protobuf>=4.25.0
+six>=1.16.0
+
+# Optional OpenVoice path (separate venv — do NOT mix into this Coqui venv):
+#   bash scripts/setup_openvoice.sh
+#   export TTS_BACKEND=openvoice
+#   export OPENVOICE_PYTHON=$PWD/.venv-openvoice/bin/python
+#   export OPENVOICE_CKPT_DIR=$PWD/models/openvoice/checkpoints_v2
